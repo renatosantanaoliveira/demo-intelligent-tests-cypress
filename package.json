@@ -1,0 +1,20 @@
+{
+  "name": "demo-intelligent-tests-cypress",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:e2e": "npx cypress run --spec 'cypress/e2e/ui/**/*.js'",
+    "test:api": "npx cypress run --spec 'cypress/e2e/api/**/*.js'",
+    "test:mocked": "npx cypress run --spec 'cypress/e2e/api/app-actions-mocked.spec.js'",
+    "lint": "npx eslint cypress/**/*.js",
+    "report": "npx cypress run --reporter mochawesome --reporter-options reportDir=reports,overwrite=false,html=true,json=true"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.6.0"
+  }
+}
